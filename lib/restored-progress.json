@@ -1,0 +1,1084 @@
+{
+  "total": 6447,
+  "correct": 4855,
+  "unscored": 40,
+  "streak": 86,
+  "lastStudyDate": "2026-11-26",
+  "weekly": {
+    "2026-07-20": 350,
+    "2026-07-21": 100,
+    "2026-08-23": 70,
+    "2026-07-22": 76,
+    "2026-07-23": 178,
+    "2026-07-24": 76,
+    "2026-07-25": 93,
+    "2026-07-26": 73,
+    "2026-07-27": 99,
+    "2026-07-28": 71,
+    "2026-07-29": 64,
+    "2026-07-30": 128,
+    "2026-07-31": 94,
+    "2026-08-01": 116,
+    "2026-08-02": 106,
+    "2026-08-03": 73,
+    "2026-08-04": 69,
+    "2026-08-05": 65,
+    "2026-08-06": 81,
+    "2026-08-07": 103,
+    "2026-08-08": 82,
+    "2026-08-09": 73,
+    "2026-08-10": 80,
+    "2026-08-11": 93,
+    "2026-08-12": 47,
+    "2026-08-13": 79,
+    "2026-08-14": 77,
+    "2026-08-15": 43,
+    "2026-08-16": 72,
+    "2026-08-17": 47,
+    "2026-08-18": 70,
+    "2026-08-19": 147,
+    "2026-08-20": 58,
+    "2026-08-21": 50,
+    "2026-08-22": 79,
+    "2026-08-24": 72,
+    "2026-08-25": 79,
+    "2026-08-26": 58,
+    "2026-08-27": 74,
+    "2026-08-28": 98,
+    "2026-08-29": 54,
+    "2026-08-31": 98,
+    "2026-09-01": 60,
+    "2026-09-02": 56,
+    "2026-09-03": 44,
+    "2026-09-04": 35,
+    "2026-09-05": 42,
+    "2026-09-06": 41,
+    "2026-09-07": 43,
+    "2026-09-08": 43,
+    "2026-09-10": 25,
+    "2026-09-12": 38,
+    "2026-09-13": 40,
+    "2026-09-14": 29,
+    "2026-09-15": 28,
+    "2026-09-16": 3,
+    "2026-09-20": 117,
+    "2026-09-21": 74,
+    "2026-09-22": 62,
+    "2026-09-23": 53,
+    "2026-09-24": 43,
+    "2026-09-26": 60,
+    "2026-09-27": 60,
+    "2026-09-28": 59,
+    "2026-09-29": 74,
+    "2026-10-05": 61,
+    "2026-10-06": 71,
+    "2026-10-07": 43,
+    "2026-10-08": 33,
+    "2026-10-09": 40,
+    "2026-10-11": 62,
+    "2026-10-12": 44,
+    "2026-10-13": 44,
+    "2026-10-15": 31,
+    "2026-10-16": 62,
+    "2026-10-17": 44,
+    "2026-10-19": 51,
+    "2026-10-21": 42,
+    "2026-10-22": 62,
+    "2026-10-23": 57,
+    "2026-10-24": 45,
+    "2026-10-25": 74,
+    "2026-10-26": 41,
+    "2026-10-27": 39,
+    "2026-10-28": 62,
+    "2026-10-29": 43,
+    "2026-10-30": 37,
+    "2026-10-31": 27,
+    "2026-11-01": 32,
+    "2026-11-02": 29,
+    "2026-11-03": 14,
+    "2026-11-04": 16,
+    "2026-11-05": 90,
+    "2026-11-06": 90,
+    "2026-11-07": 67,
+    "2026-11-08": 66,
+    "2026-11-09": 1,
+    "2026-11-11": 65,
+    "2026-11-12": 24,
+    "2026-11-21": 52,
+    "2026-11-22": 74,
+    "2026-11-24": 44,
+    "2026-11-26": 75
+  },
+  "units": {
+    "4-たし算・ひき算": {
+      "correct": 42,
+      "total": 43
+    },
+    "4-かけ算": {
+      "correct": 71,
+      "total": 81
+    },
+    "4-わり算": {
+      "correct": 44,
+      "total": 45
+    },
+    "5-整数の性質": {
+      "correct": 58,
+      "total": 78
+    },
+    "5-小数のわり算": {
+      "correct": 129,
+      "total": 145
+    },
+    "5-平均": {
+      "correct": 15,
+      "total": 20
+    },
+    "5-割合": {
+      "correct": 225,
+      "total": 314
+    },
+    "5-文章題・速さ": {
+      "correct": 46,
+      "total": 65
+    },
+    "4-角度": {
+      "correct": 45,
+      "total": 55
+    },
+    "4-小数": {
+      "correct": 38,
+      "total": 41
+    },
+    "5-分数の計算": {
+      "correct": 101,
+      "total": 147
+    },
+    "5-体積": {
+      "correct": 284,
+      "total": 317
+    },
+    "4-面積": {
+      "correct": 43,
+      "total": 48
+    },
+    "4-大きな数": {
+      "correct": 43,
+      "total": 43
+    },
+    "5-小数のかけ算": {
+      "correct": 171,
+      "total": 234
+    },
+    "4-虫食い筆算・3桁×2桁": {
+      "correct": 366,
+      "total": 424
+    },
+    "4-虫食い筆算・3桁÷2桁": {
+      "correct": 365,
+      "total": 484
+    },
+    "5-虫食い筆算・小数のかけ算": {
+      "correct": 549,
+      "total": 671
+    },
+    "5-虫食い筆算・小数のわり算": {
+      "correct": 547,
+      "total": 641
+    },
+    "4-分数": {
+      "correct": 44,
+      "total": 47
+    },
+    "5-図形の面積": {
+      "correct": 41,
+      "total": 63
+    },
+    "5-文章題・面積": {
+      "correct": 33,
+      "total": 62
+    },
+    "4-文章題・面積": {
+      "correct": 14,
+      "total": 17
+    },
+    "5-整数と小数": {
+      "correct": 197,
+      "total": 228
+    },
+    "5-文章題・割合": {
+      "correct": 39,
+      "total": 64
+    },
+    "5-文章題・平均": {
+      "correct": 42,
+      "total": 55
+    },
+    "5-文章題・小数": {
+      "correct": 51,
+      "total": 78
+    },
+    "4-文章題・わり算": {
+      "correct": 18,
+      "total": 22
+    },
+    "4-3桁÷2桁の筆算": {
+      "correct": 918,
+      "total": 1464
+    },
+    "5-文章題・体積": {
+      "correct": 23,
+      "total": 25
+    },
+    "4-文章題・ひき算": {
+      "correct": 15,
+      "total": 17
+    },
+    "4-文章題・かけ算": {
+      "correct": 15,
+      "total": 20
+    }
+  },
+  "daily": {
+    "2026-07-20": {
+      "questions": 174,
+      "correct": 133,
+      "seconds": 2460,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": false
+    },
+    "2026-07-21": {
+      "questions": 100,
+      "correct": 0,
+      "seconds": 0,
+      "correctUnknown": true,
+      "timeUnknown": true,
+      "dailyGoalCompleted": false
+    },
+    "2026-08-23": {
+      "questions": 70,
+      "correct": 0,
+      "seconds": 0,
+      "correctUnknown": true,
+      "timeUnknown": true,
+      "dailyGoalCompleted": false
+    },
+    "2026-07-22": {
+      "questions": 88,
+      "correct": 69,
+      "seconds": 3010,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": false
+    },
+    "2026-07-23": {
+      "questions": 178,
+      "correct": 120,
+      "seconds": 3071,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": false
+    },
+    "2026-07-24": {
+      "questions": 76,
+      "correct": 60,
+      "seconds": 8401,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": false
+    },
+    "2026-07-25": {
+      "questions": 93,
+      "correct": 70,
+      "seconds": 3350,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": false
+    },
+    "2026-07-26": {
+      "questions": 73,
+      "correct": 60,
+      "seconds": 4075,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": false
+    },
+    "2026-07-27": {
+      "questions": 107,
+      "correct": 87,
+      "seconds": 3113,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": false
+    },
+    "2026-07-28": {
+      "questions": 71,
+      "correct": 60,
+      "seconds": 4024,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": false
+    },
+    "2026-07-29": {
+      "questions": 69,
+      "correct": 53,
+      "seconds": 4338,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-07-30": {
+      "questions": 132,
+      "correct": 103,
+      "seconds": 4072,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-07-31": {
+      "questions": 94,
+      "correct": 70,
+      "seconds": 3239,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-01": {
+      "questions": 116,
+      "correct": 102,
+      "seconds": 3513,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-02": {
+      "questions": 106,
+      "correct": 71,
+      "seconds": 3180,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-03": {
+      "questions": 73,
+      "correct": 64,
+      "seconds": 3006,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-04": {
+      "questions": 70,
+      "correct": 51,
+      "seconds": 3825,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-05": {
+      "questions": 69,
+      "correct": 53,
+      "seconds": 7600,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-06": {
+      "questions": 93,
+      "correct": 70,
+      "seconds": 3008,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-07": {
+      "questions": 103,
+      "correct": 90,
+      "seconds": 3259,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-08": {
+      "questions": 82,
+      "correct": 70,
+      "seconds": 3206,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-09": {
+      "questions": 73,
+      "correct": 60,
+      "seconds": 3157,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-10": {
+      "questions": 80,
+      "correct": 60,
+      "seconds": 3177,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-11": {
+      "questions": 94,
+      "correct": 81,
+      "seconds": 8408,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-12": {
+      "questions": 47,
+      "correct": 40,
+      "seconds": 2047,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-13": {
+      "questions": 79,
+      "correct": 70,
+      "seconds": 4025,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-14": {
+      "questions": 77,
+      "correct": 62,
+      "seconds": 3259,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-15": {
+      "questions": 66,
+      "correct": 55,
+      "seconds": 3050,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-16": {
+      "questions": 72,
+      "correct": 60,
+      "seconds": 3422,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-17": {
+      "questions": 69,
+      "correct": 54,
+      "seconds": 3056,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-18": {
+      "questions": 70,
+      "correct": 52,
+      "seconds": 3698,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-19": {
+      "questions": 147,
+      "correct": 110,
+      "seconds": 2954,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-20": {
+      "questions": 58,
+      "correct": 50,
+      "seconds": 3039,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-21": {
+      "questions": 61,
+      "correct": 49,
+      "seconds": 4989,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-22": {
+      "questions": 80,
+      "correct": 71,
+      "seconds": 1963,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-24": {
+      "questions": 72,
+      "correct": 60,
+      "seconds": 3330,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-25": {
+      "questions": 80,
+      "correct": 71,
+      "seconds": 4142,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-26": {
+      "questions": 67,
+      "correct": 59,
+      "seconds": 5169,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-27": {
+      "questions": 75,
+      "correct": 61,
+      "seconds": 4454,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-28": {
+      "questions": 103,
+      "correct": 95,
+      "seconds": 3239,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-29": {
+      "questions": 60,
+      "correct": 54,
+      "seconds": 3501,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-08-31": {
+      "questions": 104,
+      "correct": 83,
+      "seconds": 7693,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-09-01": {
+      "questions": 67,
+      "correct": 56,
+      "seconds": 1843,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-09-02": {
+      "questions": 65,
+      "correct": 58,
+      "seconds": 1822,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-09-03": {
+      "questions": 45,
+      "correct": 41,
+      "seconds": 2183,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-09-04": {
+      "questions": 46,
+      "correct": 37,
+      "seconds": 1777,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-09-05": {
+      "questions": 43,
+      "correct": 41,
+      "seconds": 1733,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-09-06": {
+      "questions": 41,
+      "correct": 30,
+      "seconds": 5063,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-09-07": {
+      "questions": 43,
+      "correct": 30,
+      "seconds": 1779,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-09-08": {
+      "questions": 43,
+      "correct": 30,
+      "seconds": 3137,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-09-10": {
+      "questions": 37,
+      "correct": 30,
+      "seconds": 1896,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-09-11": {
+      "questions": 12,
+      "correct": 7,
+      "seconds": 168,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": false
+    },
+    "2026-09-12": {
+      "questions": 40,
+      "correct": 32,
+      "seconds": 3676,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-09-13": {
+      "questions": 40,
+      "correct": 0,
+      "seconds": 0,
+      "correctUnknown": true,
+      "timeUnknown": true,
+      "dailyGoalCompleted": false
+    },
+    "2026-09-14": {
+      "questions": 29,
+      "correct": 24,
+      "seconds": 1883,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-09-15": {
+      "questions": 28,
+      "correct": 20,
+      "seconds": 1712,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-09-16": {
+      "questions": 3,
+      "correct": 1,
+      "seconds": 241,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": false
+    },
+    "2026-09-20": {
+      "questions": 117,
+      "correct": 39,
+      "seconds": 2218,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": false
+    },
+    "2026-09-21": {
+      "questions": 74,
+      "correct": 50,
+      "seconds": 1847,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-09-22": {
+      "questions": 62,
+      "correct": 40,
+      "seconds": 2075,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-09-23": {
+      "questions": 53,
+      "correct": 33,
+      "seconds": 1902,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-09-24": {
+      "questions": 43,
+      "correct": 30,
+      "seconds": 1867,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-09-26": {
+      "questions": 60,
+      "correct": 44,
+      "seconds": 1181,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-09-27": {
+      "questions": 60,
+      "correct": 38,
+      "seconds": 1840,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-09-28": {
+      "questions": 59,
+      "correct": 40,
+      "seconds": 2895,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-09-29": {
+      "questions": 74,
+      "correct": 50,
+      "seconds": 3990,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-05": {
+      "questions": 61,
+      "correct": 40,
+      "seconds": 2628,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-06": {
+      "questions": 71,
+      "correct": 43,
+      "seconds": 1800,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-07": {
+      "questions": 43,
+      "correct": 30,
+      "seconds": 1858,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-08": {
+      "questions": 33,
+      "correct": 21,
+      "seconds": 2863,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": false
+    },
+    "2026-10-09": {
+      "questions": 40,
+      "correct": 30,
+      "seconds": 1843,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-11": {
+      "questions": 62,
+      "correct": 40,
+      "seconds": 3515,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-12": {
+      "questions": 44,
+      "correct": 30,
+      "seconds": 2111,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-13": {
+      "questions": 44,
+      "correct": 31,
+      "seconds": 1867,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-15": {
+      "questions": 31,
+      "correct": 21,
+      "seconds": 1828,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-16": {
+      "questions": 62,
+      "correct": 41,
+      "seconds": 2537,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-17": {
+      "questions": 44,
+      "correct": 30,
+      "seconds": 2022,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-19": {
+      "questions": 51,
+      "correct": 32,
+      "seconds": 2820,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-21": {
+      "questions": 42,
+      "correct": 30,
+      "seconds": 4898,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-22": {
+      "questions": 62,
+      "correct": 42,
+      "seconds": 1353,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-23": {
+      "questions": 57,
+      "correct": 40,
+      "seconds": 3602,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-24": {
+      "questions": 45,
+      "correct": 30,
+      "seconds": 884,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-25": {
+      "questions": 74,
+      "correct": 50,
+      "seconds": 3566,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-26": {
+      "questions": 41,
+      "correct": 27,
+      "seconds": 1820,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-27": {
+      "questions": 39,
+      "correct": 25,
+      "seconds": 2457,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-28": {
+      "questions": 62,
+      "correct": 44,
+      "seconds": 3683,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-29": {
+      "questions": 43,
+      "correct": 30,
+      "seconds": 2144,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-30": {
+      "questions": 37,
+      "correct": 30,
+      "seconds": 1840,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-10-31": {
+      "questions": 27,
+      "correct": 20,
+      "seconds": 7310,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-11-01": {
+      "questions": 32,
+      "correct": 32,
+      "seconds": 1847,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-11-02": {
+      "questions": 29,
+      "correct": 25,
+      "seconds": 1735,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-11-03": {
+      "questions": 14,
+      "correct": 10,
+      "seconds": 117,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-11-04": {
+      "questions": 16,
+      "correct": 11,
+      "seconds": 159,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": false
+    },
+    "2026-11-05": {
+      "questions": 90,
+      "correct": 77,
+      "seconds": 2289,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-11-06": {
+      "questions": 90,
+      "correct": 80,
+      "seconds": 2133,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-11-07": {
+      "questions": 67,
+      "correct": 53,
+      "seconds": 1450,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-11-08": {
+      "questions": 66,
+      "correct": 55,
+      "seconds": 502,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-11-09": {
+      "questions": 1,
+      "correct": 1,
+      "seconds": 10,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": false
+    },
+    "2026-11-11": {
+      "questions": 65,
+      "correct": 50,
+      "seconds": 3512,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-11-12": {
+      "questions": 24,
+      "correct": 20,
+      "seconds": 2482,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-11-20": {
+      "questions": 0,
+      "correct": 0,
+      "seconds": 4,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": false
+    },
+    "2026-11-21": {
+      "questions": 52,
+      "correct": 50,
+      "seconds": 7211,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-11-22": {
+      "questions": 74,
+      "correct": 50,
+      "seconds": 499,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-11-24": {
+      "questions": 44,
+      "correct": 30,
+      "seconds": 348,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-11-26": {
+      "questions": 75,
+      "correct": 50,
+      "seconds": 439,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    }
+  }
+}
