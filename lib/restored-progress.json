@@ -1,9 +1,9 @@
 {
-  "total": 6447,
-  "correct": 4855,
+  "total": 6487,
+  "correct": 4885,
   "unscored": 40,
-  "streak": 86,
-  "lastStudyDate": "2026-11-26",
+  "streak": 87,
+  "lastStudyDate": "2026-11-27",
   "weekly": {
     "2026-07-20": 350,
     "2026-07-21": 100,
@@ -107,7 +107,8 @@
     "2026-11-21": 52,
     "2026-11-22": 74,
     "2026-11-24": 44,
-    "2026-11-26": 75
+    "2026-11-26": 75,
+    "2026-11-27": 40
   },
   "units": {
     "4-たし算・ひき算": {
@@ -123,20 +124,20 @@
       "total": 45
     },
     "5-整数の性質": {
-      "correct": 58,
-      "total": 78
+      "correct": 59,
+      "total": 79
     },
     "5-小数のわり算": {
       "correct": 129,
       "total": 145
     },
     "5-平均": {
-      "correct": 15,
-      "total": 20
+      "correct": 26,
+      "total": 34
     },
     "5-割合": {
-      "correct": 225,
-      "total": 314
+      "correct": 226,
+      "total": 315
     },
     "5-文章題・速さ": {
       "correct": 46,
@@ -151,24 +152,24 @@
       "total": 41
     },
     "5-分数の計算": {
-      "correct": 101,
-      "total": 147
+      "correct": 102,
+      "total": 148
     },
     "5-体積": {
       "correct": 284,
       "total": 317
     },
     "4-面積": {
-      "correct": 43,
-      "total": 48
+      "correct": 44,
+      "total": 49
     },
     "4-大きな数": {
       "correct": 43,
       "total": 43
     },
     "5-小数のかけ算": {
-      "correct": 171,
-      "total": 234
+      "correct": 172,
+      "total": 235
     },
     "4-虫食い筆算・3桁×2桁": {
       "correct": 366,
@@ -191,12 +192,12 @@
       "total": 47
     },
     "5-図形の面積": {
-      "correct": 41,
-      "total": 63
+      "correct": 42,
+      "total": 64
     },
     "5-文章題・面積": {
-      "correct": 33,
-      "total": 62
+      "correct": 34,
+      "total": 64
     },
     "4-文章題・面積": {
       "correct": 14,
@@ -215,20 +216,20 @@
       "total": 55
     },
     "5-文章題・小数": {
-      "correct": 51,
-      "total": 78
+      "correct": 52,
+      "total": 80
     },
     "4-文章題・わり算": {
       "correct": 18,
       "total": 22
     },
     "4-3桁÷2桁の筆算": {
-      "correct": 918,
-      "total": 1464
+      "correct": 928,
+      "total": 1479
     },
     "5-文章題・体積": {
-      "correct": 23,
-      "total": 25
+      "correct": 24,
+      "total": 26
     },
     "4-文章題・ひき算": {
       "correct": 15,
@@ -1076,6 +1077,14 @@
       "questions": 75,
       "correct": 50,
       "seconds": 439,
+      "correctUnknown": false,
+      "timeUnknown": false,
+      "dailyGoalCompleted": true
+    },
+    "2026-11-27": {
+      "questions": 40,
+      "correct": 30,
+      "seconds": 413,
       "correctUnknown": false,
       "timeUnknown": false,
       "dailyGoalCompleted": true
